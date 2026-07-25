@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Confirm Order</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 50px auto;
+      background-color: #fff;
+      padding: 20px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    .order-summary {
+      margin-bottom: 20px;
+    }
+
+    .order-item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .order-item span {
+      font-weight: bold;
+    }
+
+    .confirm-btn {
+      background-color: #3498db;
+      color: #fff;
+      padding: 10px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .confirm-btn:hover {
+      background-color: #2980b9;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Confirm Your Order</h1>
+
+    <div class="order-summary">
+      <h2>Your Order Summary</h2>
+      <div class="order-item">
+        <span>Product:</span>
+        <span>Product Name</span>
+      </div>
+      <div class="order-item">
+        <span>Quantity:</span>
+        <span>2</span>
+      </div>
+      <div class="order-item">
+        <span>Total Price:</span>
+        <span>$50.00</span>
+      </div>
+    </div>
+
+    <button class="confirm-btn">Confirm Order</button>
+  </div>
+
+</body>
+</html>

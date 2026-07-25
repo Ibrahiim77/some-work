@@ -1,0 +1,36 @@
+Customer Name: ali
+Product ID: 123
+Product Price: 500.0
+Product Quantity: 5
+Total Bill: 2500.0
+
+Customer Name: jh
+Product ID: 111
+Product Price: 50.0
+Product Quantity: 5
+Total Bill: 250.0
+
+Customer Name: fgh
+Product ID: 56
+Product Price: 546.0
+Product Quantity: 54
+Total Bill: 29484.0
+
+Customer Name: ali
+Product ID: 123
+Product Price: 100.0
+Product Quantity: 10
+Total Bill: 1000.0
+
+Customer Name: aaa
+Product ID: 12
+Product Price: 12.0
+Product Quantity: 231
+Total Bill: 2772.0
+
+Customer Name: sads
+Product ID: 343
+Product Price: 12.0
+Product Quantity: 31
+Total Bill: 372.0
+

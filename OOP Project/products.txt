@@ -1,0 +1,6 @@
+give,iron,qazi,0323
+give,laptop,mosuu,0322
+rent,watch,ibrahim,03137617910
+rent,perfume,jhanguu,0322333577987
+rent,jordans,hamza,0301
+give,helmet,kriti,0345  

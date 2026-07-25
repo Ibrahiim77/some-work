@@ -1,0 +1,3 @@
+Candy1,5771,345,12.0,Food
+wohi wala,123,-47,1400.0,pistol
+hehehe,123,-47,120.0,han
